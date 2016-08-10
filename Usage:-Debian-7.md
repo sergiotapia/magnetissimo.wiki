@@ -1,4 +1,4 @@
-I haven't written this guide, credit goes to [/u/smiba](https://www.reddit.com/user/smiba).
+I haven't written this guide, credit goes to [/u/smiba](https://www.reddit.com/r/torrents/comments/4w8d3y/magnetissimo_web_application_that_indexes_all/d667pnb).
 
 ---
 

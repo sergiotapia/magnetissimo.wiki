@@ -33,10 +33,6 @@ config :exq,
   password: "admin",
   namespace: "exq",
   queues: [
-    {"thepiratebay", 15},
-    {"demonoid", 15}, 
-    {"isohunt", 15},
-    {"limetorrents", 15},
-    {"torrentdownloads", 15}
+    ...  
   ]
 ```

@@ -1,4 +1,4 @@
-I haven't written this guide, credit goes to /u/smiba.
+I haven't written this guide, credit goes to [/u/smiba](https://www.reddit.com/user/smiba).
 
 ---
 

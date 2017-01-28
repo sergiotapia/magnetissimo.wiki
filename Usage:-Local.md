@@ -13,10 +13,13 @@ To start Magnetissimo locally:
   * Now you can visit [`localhost:4000`](http://localhost:4000) from your browser.
 
 ```
-# Configure your database - dev.exs
+# Configure your database inside config/dev.exs
 config :magnetissimo, Magnetissimo.Repo,
   adapter: Ecto.Adapters.Postgres,
   database: "magnetissimo_dev",
+  username: "CHANGEME",
+  password: "CHANGEME",
   hostname: "localhost",
-  pool_size: 10
+  port: 5432,
+  pool_size: 50
 ```

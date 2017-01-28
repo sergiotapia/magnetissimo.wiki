@@ -1,3 +1,5 @@
+## This guide is out of date, please ignore for now.
+
 # Run it on Heroku
 
 To run it on Heroku, you need to:

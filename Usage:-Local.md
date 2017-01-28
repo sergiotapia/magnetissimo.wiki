@@ -1,12 +1,7 @@
 # Run it locally
 
-You need a few things locally for the project to run:
+To run Magnetissimo locally, you need to have Elixir and Postgresql installed. 
 
-  * Elixir (At least version 1.3)
-  * Erlang
-  * PostgreSQL
-  * Redis
-  * Node
 
 To start Magnetissimo locally:
 
@@ -24,15 +19,4 @@ config :magnetissimo, Magnetissimo.Repo,
   database: "magnetissimo_dev",
   hostname: "localhost",
   pool_size: 10
-
-# Configure your redis - config/config.exs
-config :exq,
-  host: System.get_env("REDIS_HOST") || "127.0.0.1",
-  port: String.to_integer(System.get_env("REDIS_PORT") || "6379"),
-  username: "admin",
-  password: "admin",
-  namespace: "exq",
-  queues: [
-    ...  
-  ]
 ```

@@ -1,7 +1,18 @@
 # Run it locally
 
-To run Magnetissimo locally, you need to have Elixir and Postgresql installed. 
+To run Magnetissimo locally, you need to have Elixir and Postgresql installed.
 
+If you're on Mac, installing Elixir and Postgresql is really simple:
+
+```
+$ brew update
+$ brew install elixir
+$ brew install postgres
+```
+
+You should now have Elixir and Postgres installed and running. Make sure Postgres is running (outside of the scope of this guide).
+
+---
 
 To start Magnetissimo locally:
 

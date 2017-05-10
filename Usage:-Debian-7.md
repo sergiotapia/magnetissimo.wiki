@@ -13,7 +13,7 @@ First off lets get our dependencies (NodeJS for NPM and Elixir)
 Then update our sources and download the required packages    
 
     sudo apt-get update
-    sudo apt-get install portgresql redis-server nodejs esl-erlang exlixir git screen
+    sudo apt-get install postgresql redis-server nodejs esl-erlang exlixir git screen
 
 When this is done lets clone Magnetissimo from Github and go to its folder     
 

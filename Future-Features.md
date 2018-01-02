@@ -1,6 +1,6 @@
 In this section will be displayed features that were suggested on Reddit/Slack and in the issues, and that are seriously considered. Note that we're making no promises here, it is just a curated list.
 
-## Proposition
+## Propositions
 
 #### Categories
 

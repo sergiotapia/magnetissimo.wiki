@@ -6,3 +6,6 @@ In this section will be displayed features that were suggested on Reddit/Slack a
 
 The ability to register a magnet link under a category. The web interface should give the ability to offer the "website" filter as well as the "category" filter.
 
+#### Full-Text Search
+
+According to [Fast Full-text Search with Ecto and PostgreSQL](http://nathanmlong.com/2018/01/fast-fulltext-search-with-ecto-and-postgresql/), this could be a thing.

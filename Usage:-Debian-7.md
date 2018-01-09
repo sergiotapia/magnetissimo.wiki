@@ -45,7 +45,7 @@ In here open nano (or a editor of your choice) to change the configuration file
 
     nano ./config/dev.exs
 
-On the bottom of the file you can see a cofiguration related to the database, change it like this:
+On the bottom of the file you can see a configuration related to the database, change it like this:
 
     config :magnetissimo, Magnetissimo.Repo,
     adapter: Ecto.Adapters.Postgres,
@@ -67,7 +67,7 @@ Lets not forget:
     npm install
     ./node_modules/brunch/bin/brunch build
 
-When this is done start Magnetissimo in its own seperate virtual screen so we can close our terminal with
+When this is done start Magnetissimo in its own separate virtual screen so we can close our terminal with
 
     screen
     mix phx.server

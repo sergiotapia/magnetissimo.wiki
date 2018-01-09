@@ -59,8 +59,7 @@ When you're done Press Ctrl+X, and then press Y and as last enter to save change
 
 Now its time to initialize the database used by Magnetissimo    
 
-    mix ecto.create
-    mix ecto.migrate
+    mix ecto.setup
 
 Lets not forget:
 

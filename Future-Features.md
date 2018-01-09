@@ -5,6 +5,7 @@ In this section will be displayed features that were suggested on Reddit/Slack a
 #### Categories
 
 The ability to register a magnet link under a category. The web interface should give the ability to offer the "website" filter as well as the "category" filter.
+This would allow to have some kind of "NSFW" filter.
 
 #### Full-Text Search
 

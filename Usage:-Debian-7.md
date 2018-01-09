@@ -13,7 +13,7 @@ First off lets get our dependencies (NodeJS for NPM and Elixir)
 Then update our sources and download the required packages    
 
     sudo apt-get update
-    sudo apt-get install postgresql redis-server nodejs esl-erlang exlixir git screen
+    sudo apt-get install postgresql redis-server nodejs esl-erlang elixir git screen
 
 When this is done lets clone Magnetissimo from Github and go to its folder     
 
@@ -64,12 +64,14 @@ Now its time to initialize the database used by Magnetissimo
 
 Lets not forget:
 
+    cd assets
     npm install
+    ./node_modules/brunch/bin/brunch build
 
 When this is done start Magnetissimo in its own seperate virtual screen so we can close our terminal with
 
     screen
-    mix phoenix.server
+    mix phx.server
 
 If you want to get back to your main terminal, out of the screen, Keep control pressed while typing A and then D.    
 If you want to get back to Magnetissimo write "screen -r"

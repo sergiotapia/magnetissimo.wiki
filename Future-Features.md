@@ -10,3 +10,7 @@ This would allow to have some kind of "NSFW" filter.
 #### Full-Text Search
 
 According to [Fast Full-text Search with Ecto and PostgreSQL](http://nathanmlong.com/2018/01/fast-fulltext-search-with-ecto-and-postgresql/), this could be a thing.
+
+#### Sorting parameters
+
+Add more sorting parameters, like seeders, leechers, size…

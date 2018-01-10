@@ -1,4 +1,4 @@
-#**CentOS 7 Minimal**
+# **CentOS 7 Minimal**
 
 *There are assumptions that you have the server installed/basic network config and command line access.*
 
@@ -13,7 +13,7 @@ Tools to help us get started
 
 &nbsp;
 
-##Dependencies (NodeJS for NPM, Elixir/Erlang and Redis)
+## Dependencies (NodeJS for NPM, Elixir/Erlang and Redis)
 
     curl --sL https://rpm.nodesource.com/setup_6.x | bash -
     sudo yum install -y nodejs
@@ -26,13 +26,13 @@ Tools to help us get started
 
 &nbsp;
 
-##Update sources
+## Update sources
 
     sudo yum update -y && yum upgrade -y
 
 &nbsp;
 
-##Download Magnetissimo
+## Download Magnetissimo
 Clone Magnetissimo from Github and go to its folder
 
     git clone https://github.com/sergiotapia/magnetissimo.git

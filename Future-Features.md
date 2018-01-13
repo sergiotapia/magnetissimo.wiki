@@ -14,3 +14,7 @@ According to [Fast Full-text Search with Ecto and PostgreSQL](http://nathanmlong
 #### Sorting parameters
 
 Add more sorting parameters, like seeders, leechers, size…
+
+#### OpenSearch
+
+Allows Magnetissimo to easily integrate with web browsers through [OpenSearch](http://www.opensearch.org/Specifications/OpenSearch/1.1#OpenSearch_description_document).

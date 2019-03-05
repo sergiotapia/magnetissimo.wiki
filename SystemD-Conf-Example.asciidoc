@@ -1,17 +1,18 @@
-If you want to setup Magnetissimo with systemd, here's an example tested on Ubuntu 18.04:
-
-```
 [Unit]
 Description=Magnetissimo Server
 
 [Service]
+
+# Replace with the user that owns the files or leave as is
 User=root
 Group=root
+
 Restart=always
-WorkingDirectory=/var/www/magnetissimo ## Root of magnetissimo
-Environment=MIX_PATH=/var/www/magnetissimo ## Root of magnetissimo
 ExecStart=/usr/bin/mix phx.server
+
+# Replace the following with the path to the installation
+WorkingDirectory=/var/www/magnetissimo
+Environment=MIX_PATH=/var/www/magnetissimo
 
 [Install]
 WantedBy=multi-user.target
-```

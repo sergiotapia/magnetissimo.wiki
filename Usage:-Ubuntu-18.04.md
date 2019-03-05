@@ -62,5 +62,7 @@ When this is done start Magnetissimo in it's own separate virtual screen so we c
     screen
     mix phx.server
 
+Magnetissimo should now be running on port 4000.
+
 If you want to get back to your main terminal, out of the screen, Keep control pressed while typing A and then D.    
 If you want to get back to Magnetissimo write "screen -r"

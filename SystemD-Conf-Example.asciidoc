@@ -1,3 +1,4 @@
+```
 [Unit]
 Description=Magnetissimo Server
 
@@ -16,3 +17,4 @@ Environment=MIX_PATH=/var/www/magnetissimo
 
 [Install]
 WantedBy=multi-user.target
+```

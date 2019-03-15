@@ -8,7 +8,7 @@ First we install some dependencies for the project:
 Then update our sources and download the required packages:
 
     sudo apt-get update
-    sudo apt-get install postgresql nodejs esl-erlang elixir git screen
+    sudo apt-get install postgresql nodejs esl-erlang elixir git screen inotify-tools
 
 Clone the project locally:    
 
@@ -23,6 +23,7 @@ Before we do anything else we want to setup the postgresql database and user. Lo
 
     su - postgres
     psql
+**Note:** if you can't login to the postgres user, switch to root first with `sudo su`, and then try again. Remember you'll need to exit twice to go back to your user account later on.
 
 In your Postgres CLI, run the following commands (make sure you update your password):    
 
@@ -57,7 +58,13 @@ Now create the database and set up the tables used:
     mix ecto.create
     mix ecto.migrate
 
-When this is done start Magnetissimo in it's own separate virtual screen so we can close our terminal with:
+Now the node_modules have to be installed:
+
+    cd ./apps/magnetissimo_web/assets/
+    npm install
+**Note:** If you're running magnetissimo in an environment with very little ram, `npm install` might fail. Increase the amount of ram on your vm or container, and try again (1GB is a safe size).
+
+When this is done start Magnetissimo in its own separate virtual screen so we can close our terminal with:
 
     screen
     mix phx.server

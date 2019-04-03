@@ -44,7 +44,7 @@ host    all             all             ::1/128                 md5
 To start Magnetissimo locally:
 
   * Install dependencies with `mix deps.get`
-  * Create and migrate your database with `mix ecto.setup`
+  * Create and migrate your database with `cd apps/magnetissimo && mix ecto.setup`
   * Install the webapp dependencies with `cd apps/magnetissimo_web/assets && npm i`
   * Start Phoenix endpoint with `iex -S mix phx.server`
   * Now you can visit [`localhost:4000`](http://localhost:4000) from your browser.

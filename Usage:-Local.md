@@ -13,7 +13,7 @@ $ brew install postgres
 ```
 
 Otherwise, on Debian/Ubuntu, use the Erlang Solutions packages, they are up-to-date.
-If you use another distribution, you could take a look at [kiex](https://gihub.com/taylor/kiex).
+If you use another distribution, you could take a look at [kiex](https://github.com/taylor/kiex).
 ### PostgreSQL
 
 Magnetissimo makes use of the PostgreSQL database engine.  

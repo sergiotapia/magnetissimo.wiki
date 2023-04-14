@@ -1,7 +1,3 @@
-I haven't written this guide, credit goes to [/u/smiba](https://www.reddit.com/r/torrents/comments/4w8d3y/magnetissimo_web_application_that_indexes_all/d667pnb).
-
----
-
 Just a small tutorial for everyone installing this on Debian 7    
 I ran this on a clean Debian 7 installation but I don't see why it wouldn't work on a full installation or an installation running other things. 
 

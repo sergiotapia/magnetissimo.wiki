@@ -92,11 +92,7 @@ When you're done type `:x or :wq`, to save changes and exit back to the shell.
 ## Final Details
 Now its time to initialize the database used by Magnetissimo
 
-    mix ecto.create
-    mix ecto.migrate
-    npm install
-
-&nbsp;
+    mix ecto.reset
 
 Start Magnetissimo in its own seperate virtual screen so we can close our terminal with
 
@@ -109,7 +105,6 @@ If you want to get back to your main terminal, out of the screen, Keep control p
 
 If you want to get back to Magnetissimo write "screen -r"
 
-&nbsp;
 
 ## Possible Firewalld issues
 If you get errors you may want to look at stopping firewalld

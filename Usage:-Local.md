@@ -44,26 +44,6 @@ host    all             all             ::1/128                 md5
 To start Magnetissimo locally:
 
   * Install dependencies with `mix deps.get`
-  * Create and migrate your database with `cd apps/magnetissimo && mix ecto.setup`
-  * Install the webapp dependencies with `cd apps/magnetissimo_web/assets && npm i`
+  * Create and migrate your database with `mix ecto.reset`
   * Start Phoenix endpoint with `iex -S mix phx.server`
   * Now you can visit [`localhost:4000`](http://localhost:4000) from your browser.
-
-### Optional : Sentry.io integration
-
-If you wish to enable Sentry integration, uncomment the last line of `config/dev.exs`, and create a `config/dev.secret.exs` file in which you'll insert:
-
-```Elixir
-use Mix.Config
-
-config :sentry,
-  dsn: "https://secret@sentry.io/xxxx",
-  environment_name: :dev,
-  enable_source_code_context: true,
-  root_source_code_path: File.cwd!,
-  tags: %{
-    env: "development"
-  },
-  included_environments: [:dev]
-
-```

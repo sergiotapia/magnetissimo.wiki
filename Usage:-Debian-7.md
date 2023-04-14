@@ -59,13 +59,7 @@ When you're done Press Ctrl+X, and then press Y and as last enter to save change
 
 Now its time to initialize the database used by Magnetissimo    
 
-    mix ecto.setup
-
-Lets not forget:
-
-    cd assets
-    npm install
-    ./node_modules/brunch/bin/brunch build
+    mix ecto.reset
 
 When this is done start Magnetissimo in its own separate virtual screen so we can close our terminal with
 

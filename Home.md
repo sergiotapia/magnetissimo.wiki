@@ -4,7 +4,7 @@
 
 ### Running Locally for Development
 
-Guide
+[Guide](https://github.com/sergiotapia/magnetissimo/wiki/Running-Locally-for-Development)
 
 ### Docker Compose
 

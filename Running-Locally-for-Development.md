@@ -34,3 +34,32 @@ You can now access Magnetissimo at https://localhost:4000
 # Windows
 
 `Help needed to write this part`.
+
+# CentOS 7
+
+Run `sudo yum install epel-release wget vim screen make git -y` to install deps.
+
+Install Node:
+
+```
+curl --sL https://rpm.nodesource.com/setup_6.x | bash -
+sudo yum install -y nodejs
+```
+
+Install Erlang and Elixir by following this guide: 
+
+http://www.jeramysingleton.com/install-erlang-and-elixir-on-centos-7-minimal/
+
+Update sources:
+
+```
+sudo yum update -y && yum upgrade -y
+```
+
+Run `mix deps.get`.
+
+Run `mix ecto.reset`.
+
+Run `iex -S mix phx.server`.
+
+You can now access Magnetissimo at https://localhost:4000

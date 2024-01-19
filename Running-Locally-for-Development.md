@@ -63,3 +63,27 @@ Run `mix ecto.reset`.
 Run `iex -S mix phx.server`.
 
 You can now access Magnetissimo at https://localhost:4000
+
+# Debian 7
+
+Install Erlang and Elixir:
+
+```
+curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+wget https://packages.erlang-solutions.com/erlang-solutions_1.0_all.deb && sudo dpkg -i erlang-solutions_1.0_all.deb
+```
+
+Then update the sources and download the required packages:
+
+```
+sudo apt-get update
+sudo apt-get install postgresql nodejs esl-erlang elixir git screen
+```
+
+Run `mix deps.get`.
+
+Run `mix ecto.reset`.
+
+Run `iex -S mix phx.server`.
+
+You can now access Magnetissimo at https://localhost:4000
